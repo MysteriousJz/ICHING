@@ -22,6 +22,8 @@
 | 莊子 Zhuangzi — Miscellaneous (11) | 道可道/莊子/雜篇 | 11 | 23,341 | ✅ complete | ✅ backfilled |
 | 焦氏易林注 — 序 + juan 1 | 焦氏易林注 | 1/16 | 4,746 | ✅ complete (S1) | ✅ (native format) |
 | 焦氏易林注 — juan 2 (需之) | 焦氏易林注 | 2/16 | 5,442 | ✅ complete (S2) | ✅ (native format) |
+| 焦氏易林注 — juan 3 (小畜之) | 焦氏易林注 | 3/16 | 6,055 | ✅ complete (S3) | ✅ (native format) |
+| 焦氏易林注 — juan 4 (屯之) | 焦氏易林注 | 4/16 | 4,864 | ✅ complete (S3) | ✅ (native format) |
 
 ---
 
@@ -35,7 +37,7 @@ Each session targets ≤ ~18.6k Han chars (< 1 hr). Within multi-juan books, ses
 |---|---|---|---|
 | S1 | 焦氏易林注 — 序, juan 1 (through 未濟, 64 sections) | ~24.2k | ✅ complete |
 | S2 | 焦氏易林注 — juan 2 | ~24k (actual 5.4k) | ✅ complete |
-| S3 | 焦氏易林注 — juan 3–4 | ~20k | ⬜ |
+| S3 | 焦氏易林注 — juan 3–4 (1.5× pilot) | ~20k (actual 10.9k) | ✅ complete |
 | S4 | 焦氏易林注 — juan 5–6 | ~20k | ⬜ |
 | S5 | 焦氏易林注 — juan 7–8 | ~20k | ⬜ |
 | S6 | 焦氏易林注 — juan 9–10 | ~20k | ⬜ |
@@ -118,3 +120,4 @@ Each session targets ≤ ~18.6k Han chars (< 1 hr). Within multi-juan books, ses
 | 1 (backfill) | 2026-11-23 | Sarah | Pinyin backfill: all 33 莊子 chapters (463 sections ZH→PY) — uniform ZH/PY/EN everywhere | — | 65,180 (already counted) | 0 |
 | 1 (second half) | 2026-11-23 | Sarah | 焦氏易林注: juan 1 sections 13–64 (同人–未濟) — **juan 1 complete** | next: S2, juan 2 | ~2.9k | 2 |
 | 2 | 2026-11-30 | Sarah | 焦氏易林注: juan 2 complete (需之 cycle, 64 sections + header) — 65/65 ZH verified identical | next: S3, juan 3 | 5,442 | 2 |
+| 3 | 2026-11-30 | Sarah | 焦氏易林注: **juan 3 + juan 4 complete** (小畜之, 屯之 cycles) — 1.5× pilot; 130/130 ZH verified identical; ~5 min verify+commit overhead | next: S4, juan 5–6 | 10,919 | 0 |

@@ -190,3 +190,13 @@ All 11 Miscellaneous Chapters translated into `雜篇/en/` (2026-11-22, requeste
 - `[uncertain]` flags: 2 (§35 garbled transmission; §40 一/以 crux — annotator undecided).
 - Historical allusions preserved with citations (Xiang Liang, King Ling at Qianxi, Cui Zhu/Tang Jiang, Duke of Zhou's vow, Tingjian/Gaoyao, Physician Huan/Duke Jing of Jin, vanishing door-pin).
 - Running totals: **35 of ~50 book-units complete** （莊子 33 + 焦氏易林注 juans 1–2), ~73.6k Han net, uniform ZH/PY/EN. Checkpoint for resume: **S3 — 焦氏易林注 juan 3 (+juan 4 if pace holds)**.
+
+---
+
+## Session entry 7 — S3 (1.5× pilot): 焦氏易林注 juan 3 + juan 4 (2026-11-30)
+
+- **Two juans in one session** per Joey's 1.5× challenge: juan 3 (小畜之, 64 sections, 6,055 Han) + juan 4 (屯之, 64 sections, 4,864 Han), full ZH/PY/EN.
+- Automated fidelity check: **130/130 ZH blocks character-identical** (65+65: 行唐尚秉和節之注 header + 64 sections each).
+- **Timekeeping (per instruction):** extraction+pinyin scripted (~2 min); translation + composition dominated the session; verification scripted (~3 min). The 1.5× target (2 juans ≈ 11k Han) fit within the ~50-minute work window with scripted extraction/verification absorbing the mechanical load — **recommend all future sessions pair juans as standard, reserving single-juan sessions only for unusually dense juans.**
+- `[uncertain]` flags: 0 new (juan 3 §13, §35, §38 carry annotator's own "not clear" admissions; juan 4 §41's judged-interpolation note preserved; both handled by keeping the annotator's doubt, not repairing it).
+- Running totals: **37 of ~50 book-units complete** (莊子 33 + 焦氏易林注 juans 1–4), ~84.5k Han net, uniform ZH/PY/EN. Checkpoint for resume: **S4 — 焦氏易林注 juan 5 + juan 6**.
