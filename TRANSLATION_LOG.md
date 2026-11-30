@@ -179,3 +179,14 @@ All 11 Miscellaneous Chapters translated into `雜篇/en/` (2026-11-22, requeste
 - Automated fidelity check: **66/66 ZH blocks character-identical** (66 = 序 + 卷一 title + 64 sections); confirmed no leakage from the source file's second content cycle (the same file continues into 坤之 hexagram-cycle 2 — only the 乾之 cycle of juan 1 was taken).
 - `[uncertain]` flags this segment: 2 (§21 黔啄 bird-image gloss; §63 命制輸班 Luban-lot image). §39's illegible graph ● and §43's annotator-admitted 餘象多未詳 are flagged in-line.
 - Running totals: 34 chapters/books complete (莊子 33 + 焦氏易林注 juan 1), ~68k Han translated net, uniform ZH/PY/EN format throughout.
+
+---
+
+## Session entry 6 — S2 complete: 焦氏易林注 juan 2 (2026-11-30)
+
+- **焦氏易林注 juan 2 complete** （需之 cycle): header + 64 sections, full ZH/PY/EN.
+- Automated fidelity check: **65/65 ZH blocks character-identical** to source ctext cells (65 = 卷二 title + 64 sections). Source structure differs from juan 1 (no separate 序； colophon cells 行唐尚秉和節之注 / 校刊 noted in file header, not body).
+- Actual size: **5,442 Han** (vs. ~24k estimate) — juan 2's annotation is terser than juan 1's; S2 completes within a single session. **Schedule note: the remaining juans (3–16) are likely similarly terser; future sessions should pair juans (e.g. S3 = juan 3 + start of juan 4) to fill an hour.**
+- `[uncertain]` flags: 2 (§35 garbled transmission; §40 一/以 crux — annotator undecided).
+- Historical allusions preserved with citations (Xiang Liang, King Ling at Qianxi, Cui Zhu/Tang Jiang, Duke of Zhou's vow, Tingjian/Gaoyao, Physician Huan/Duke Jing of Jin, vanishing door-pin).
+- Running totals: **35 of ~50 book-units complete** （莊子 33 + 焦氏易林注 juans 1–2), ~73.6k Han net, uniform ZH/PY/EN. Checkpoint for resume: **S3 — 焦氏易林注 juan 3 (+juan 4 if pace holds)**.
