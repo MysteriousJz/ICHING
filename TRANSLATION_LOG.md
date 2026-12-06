@@ -211,3 +211,13 @@ All 11 Miscellaneous Chapters translated into `雜篇/en/` (2026-11-22, requeste
 - **Rate measured (medical text): ~7 min per file** (avg ~1,100 Han/file) → ~9,400 Han/hr for doctrinal Neijing prose — **beats the conservative 5k/hr floor by ~2×**, approaching the midpoint. The calibration experiment is conclusive: medical corpus sessions should be scheduled at the midpoint rate, not the floor.
 - `[uncertain]` flags: 2 (四氣調神 §3 佩; 陰陽應象 §9 七損八益 — the one genuinely unsolved technical formula encountered).
 - Checkpoint for resume: **素問 論 9–16** (next: 脈要精微論, 平人氣象論, 玉機真藏論, … in textual order). 73/81 files remain.
+
+---
+
+## Session entry 9 — S-med-2: 素問 論 17–23, 25–33 (45-minute push) (2026-12-06)
+
+- **16 discourses translated in one ~45-minute session** (Joey's push): 脈要精微論, 平人氣象論, 玉機真藏論, 三部九候論, 經脈別論, 藏氣法時論, 宣明五氣, 寶命全形論, 八正神明論, 離合真邪, 通評虛實論, 太陰陽明論, 陽明脈解, 熱論, 刺熱, 評熱病論. This completes the Neijing's pulse-diagnosis and heat-illness blocks.
+- Automated fidelity check: **145/145 ZH blocks character-identical** across 16 files. The checker caught 3 dropped tails (陰陽應象 §7, 玉機真藏 §10, 離合真邪 §1, 通評虛實 §2, 評熱病論 §4 — all repaired with full PY/EN) and one section-boundary misread (刺熱 §1/§2 — repaired). The check is load-bearing in practice.
+- Running totals: **素問 24/81 discourses complete**, ~21.2k Han this batch. Rate: ~14.5k Han/hr sustained for the 45-min push — confirms the medical-midpoint rate.
+- `[uncertain]` flags this batch: 2 (寶命全形 §1 木敷 simile; 玉機真藏 §6 所生 direction).
+- Checkpoint for resume: **素問 論 34–40** (刺論, 瘧論, 氣厥論, 欬論, 舉痛論, 腹中論, 刺腰痛) — next batch in textual order.

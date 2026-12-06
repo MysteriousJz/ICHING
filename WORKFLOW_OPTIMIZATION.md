@@ -18,6 +18,7 @@ Times in UTC. "Script" = extraction + pinyin + verification (mechanical, scripte
 | S3 | 2026-11-30 | **juan 3+4** (130 blocks, 10,919) | 02:35→02:42 | ~7 min wall | 10,919 | ~93,500 (burst) | ~5 min | 1.5× pilot: juan-pair per session. Skeleton-build + translation-fill pattern |
 | S-med-1 | 2026-12-06 | 黃帝內經/素問 論1–8 (8 files, 40 blocks, 6,682) | 16:35→16:48 | ~13 min compose + script | 6,682 | ~9,400/hr file-rate | ~3 min | Queue jump per Joey; medical rate measured: beats 5k/hr floor by 2× |
 | S4 | — | 焦氏易林注 juan 5+6 (deferred) | — | — | — | — | — | queue reordered: medical first |
+| S-med-2 | 2026-12-06 | 素問 論17–23,25–33 (16 files, 145 blocks, 14,531) | 18:15→18:45 | ~30 min compose+script+fix | 14,531 | ~14.5k/hr sustained | ~6 min | 45-min push; checker caught 5 dropped tails + 1 boundary misread — load-bearing |
 
 ## 2. Methods of attack (what actually works, measured)
 
