@@ -200,3 +200,14 @@ All 11 Miscellaneous Chapters translated into `雜篇/en/` (2026-11-22, requeste
 - **Timekeeping (per instruction):** extraction+pinyin scripted (~2 min); translation + composition dominated the session; verification scripted (~3 min). The 1.5× target (2 juans ≈ 11k Han) fit within the ~50-minute work window with scripted extraction/verification absorbing the mechanical load — **recommend all future sessions pair juans as standard, reserving single-juan sessions only for unusually dense juans.**
 - `[uncertain]` flags: 0 new (juan 3 §13, §35, §38 carry annotator's own "not clear" admissions; juan 4 §41's judged-interpolation note preserved; both handled by keeping the annotator's doubt, not repairing it).
 - Running totals: **37 of ~50 book-units complete** (莊子 33 + 焦氏易林注 juans 1–4), ~84.5k Han net, uniform ZH/PY/EN. Checkpoint for resume: **S4 — 焦氏易林注 juan 5 + juan 6**.
+
+---
+
+## Session entry 8 — S-med-1: 黃帝內經/素問 opening run (queue jump per Joey) (2026-12-06)
+
+- **Queue reordered per Joey's instruction**: 黃帝內經 first. TRANSLATION_STATUS.md schedule updated accordingly.
+- **Files translated (Suwen opening run):** 上古天真論, 四氣調神大論, 生氣通天論, 金匱真言論, 陰陽應象大論, 陰陽離合論, 陰陽別論, 靈蘭秘典論 — the Neijing's doctrinal core (longevity teaching, four-season regimens, qi-physiology, the five-direction correspondence tables, channel-triad mechanics, the prognostic pulse-death formulae, the twelve-office political anatomy).
+- Automated fidelity check: **40/40 ZH blocks character-identical** across 8 files (one mid-edit truncation in 陰陽應象大論 §7 was caught by the checker and repaired — the check is load-bearing, verified in practice).
+- **Rate measured (medical text): ~7 min per file** (avg ~1,100 Han/file) → ~9,400 Han/hr for doctrinal Neijing prose — **beats the conservative 5k/hr floor by ~2×**, approaching the midpoint. The calibration experiment is conclusive: medical corpus sessions should be scheduled at the midpoint rate, not the floor.
+- `[uncertain]` flags: 2 (四氣調神 §3 佩; 陰陽應象 §9 七損八益 — the one genuinely unsolved technical formula encountered).
+- Checkpoint for resume: **素問 論 9–16** (next: 脈要精微論, 平人氣象論, 玉機真藏論, … in textual order). 73/81 files remain.

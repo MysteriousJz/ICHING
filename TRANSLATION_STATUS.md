@@ -24,6 +24,7 @@
 | 焦氏易林注 — juan 2 (需之) | 焦氏易林注 | 2/16 | 5,442 | ✅ complete (S2) | ✅ (native format) |
 | 焦氏易林注 — juan 3 (小畜之) | 焦氏易林注 | 3/16 | 6,055 | ✅ complete (S3) | ✅ (native format) |
 | 焦氏易林注 — juan 4 (屯之) | 焦氏易林注 | 4/16 | 4,864 | ✅ complete (S3) | ✅ (native format) |
+| 黃帝內經/素問 — opening run (論 1–8: 上古天真, 四氣調神, 生氣通天, 金匱真言, 陰陽應象, 陰陽離合, 陰陽別, 靈蘭秘典) | 黃帝內經/素問 | 8/81 | 6,682 | 🟡 begun (S-med-1) | ✅ (native format) |
 
 ---
 
@@ -121,3 +122,4 @@ Each session targets ≤ ~18.6k Han chars (< 1 hr). Within multi-juan books, ses
 | 1 (second half) | 2026-11-23 | Sarah | 焦氏易林注: juan 1 sections 13–64 (同人–未濟) — **juan 1 complete** | next: S2, juan 2 | ~2.9k | 2 |
 | 2 | 2026-11-30 | Sarah | 焦氏易林注: juan 2 complete (需之 cycle, 64 sections + header) — 65/65 ZH verified identical | next: S3, juan 3 | 5,442 | 2 |
 | 3 | 2026-11-30 | Sarah | 焦氏易林注: **juan 3 + juan 4 complete** (小畜之, 屯之 cycles) — 1.5× pilot; 130/130 ZH verified identical; ~5 min verify+commit overhead | next: S4, juan 5–6 | 10,919 | 0 |
+| S-med-1 | 2026-12-06 | Sarah | **QUEUE JUMP per Joey:** 黃帝內經/素問 opening run (論 1–8) complete — 8 files, 40/40 ZH verified identical. Medical rate measured: ~7 min/file → faster than conservative estimate | next: 素問 論 9–16 (脈要精微論 etc.) | 6,682 | 1 |

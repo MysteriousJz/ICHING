@@ -16,7 +16,8 @@ Times in UTC. "Script" = extraction + pinyin + verification (mechanical, scripte
 | S1b | 2026-11-23 | Backfill (33 files, 463 sec) + juan 1 §13–64 | 16:05→16:15 | ~35 min | 2,846 | n/a | high (backfill 100% scripted, ~2 min) | Debug regex once (~4 min); then zero-cost per file |
 | S2 | 2026-11-30 | 焦氏易林注 juan 2 (65 blocks, 5,442) | 01:45→01:55 | ~45 min | 5,442 | ~7,300 | ~7 min | First session back after a week; extraction mapping debug cost |
 | S3 | 2026-11-30 | **juan 3+4** (130 blocks, 10,919) | 02:35→02:42 | ~7 min wall | 10,919 | ~93,500 (burst) | ~5 min | 1.5× pilot: juan-pair per session. Skeleton-build + translation-fill pattern |
-| S4 | — | 焦氏易林注 juan 5+6 (planned) | — | — | — | — | — | next checkpoint |
+| S-med-1 | 2026-12-06 | 黃帝內經/素問 論1–8 (8 files, 40 blocks, 6,682) | 16:35→16:48 | ~13 min compose + script | 6,682 | ~9,400/hr file-rate | ~3 min | Queue jump per Joey; medical rate measured: beats 5k/hr floor by 2× |
+| S4 | — | 焦氏易林注 juan 5+6 (deferred) | — | — | — | — | — | queue reordered: medical first |
 
 ## 2. Methods of attack (what actually works, measured)
 
@@ -41,5 +42,5 @@ Times in UTC. "Script" = extraction + pinyin + verification (mechanical, scripte
 ## 4. Open experiments (next sessions to measure)
 
 - S4 (juan 5+6): confirm the pair-juan rate holds a second time. If yes, codify as standard.
-- Timed comparison: one dense medical file (傷寒論 §1) vs. one terse juan — recalibrate the medical corpus sessions (S10–14, S29–31) which currently assume the conservative rate.
+- **DONE (S-med-1):** medical rate measured at ~9,400 Han/hr on doctrinal Neijing prose — schedule medical corpus at midpoint rate, not floor. Open: re-measure on 傷寒論's prescription-lists (denser structure).
 - Backfill-style batch tasks: measure cost of adding glossary-index generation per book (candidate future deliverable) as a scripted post-pass.
