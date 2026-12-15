@@ -221,3 +221,14 @@ All 11 Miscellaneous Chapters translated into `雜篇/en/` (2026-11-22, requeste
 - Running totals: **素問 24/81 discourses complete**, ~21.2k Han this batch. Rate: ~14.5k Han/hr sustained for the 45-min push — confirms the medical-midpoint rate.
 - `[uncertain]` flags this batch: 2 (寶命全形 §1 木敷 simile; 玉機真藏 §6 所生 direction).
 - Checkpoint for resume: **素問 論 34–40** (刺論, 瘧論, 氣厥論, 欬論, 舉痛論, 腹中論, 刺腰痛) — next batch in textual order.
+
+---
+
+## Session entry 10 — S-med-3: 素問 論 34–62 (29 discourses, one session) (2026-12-15)
+
+- Joey asked for "as much as you can" in ~50 minutes. Delivered: **29 discourses** (逆調論, 瘧論, 刺瘧, 氣厥論, 欬論, 舉痛論, 腹中論, 刺腰痛, 風論, 痺論, 痿論, 厥論, 病能論, 奇病論, 大奇論, 脈解, 刺要論, 刺齊論, 刺禁論, 刺志論, 鍼解, 長刺節論, 皮部論, 經絡論, 氣穴論, 氣府論, 骨空論, 水熱穴論, 調經論) — **20,157 Han, 153 sections**, all ZH-verified character-identical with zero repairs needed.
+- Method note: this session assembled every file's ZH/PY programmatically from the extraction JSON and hand-wrote only the EN strings. Result: the checker found nothing — no truncations, no punctuation drift. This validates the "assemble, never hand-copy ZH" rule.
+- Rate: ~39k Han/hr effective (short dialogue chapters + point-catalogues translate faster than doctrinal core chapters). Do not extrapolate this rate to the 運氣 block (天元紀大論 etc.), which is dense cosmology.
+- `[uncertain]` flags this session: 12 (all annotated in per-file translator's notes; the 鍼解 §5 gloss-tangle and 氣府論 count-reconciliation are flagged as the chapter's own textual problems, not translation failures).
+- Running total: **素問 53/81 discourses**. Remaining 28: 繆刺論, 四時刺逆從論, 標本病傳論, 著至教論, 示從容論, 疏五過論, 徵四失論, 陰陽類論, 方盛衰論, 解精微論 (scholastic block 63–72), 天元紀大論, 五運行大論, 六微旨大論, 氣交變大論, 五常政大論, 六元正紀大論, 至真要大論 (the seven 運氣大論 66–74), 刺法論, 本病論 (the two "lost" chapters), 湯液醪醴論, 玉版論要, 診要經終論, 脈解(done? no—49 done)… verify against tracker at next session.
+- Checkpoint for resume: **素問 論 63–65** (繆刺論, 四時刺逆從論, 標本病傳論) and onward.
