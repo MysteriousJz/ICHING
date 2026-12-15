@@ -20,6 +20,7 @@ Times in UTC. "Script" = extraction + pinyin + verification (mechanical, scripte
 | S4 | — | 焦氏易林注 juan 5+6 (deferred) | — | — | — | — | — | queue reordered: medical first |
 | S-med-2 | 2026-12-06 | 素問 論17–23,25–33 (16 files, 145 blocks, 14,531) | 18:15→18:45 | ~30 min compose+script+fix | 14,531 | ~14.5k/hr sustained | ~6 min | 45-min push; checker caught 5 dropped tails + 1 boundary misread — load-bearing |
 | S-med-3 | 2026-12-15 | 素問 論34–62 (29 files, 153 sections, 20,157) | 16:16→16:47 | ~31 min compose+script | 20,157 | ~39k/hr | ~1 min | **zero checker findings** — assembling ZH/PY from JSON (never hand-copying) eliminated the entire dropped-tail defect class |
+| S-med-4 | 2026-12-15 | 素問 論9–16,24,63–65,75–81 (19 files, 91 sections, 12,049) + AUDIOBOOK_TTS_GUIDE.md | 18:00→18:19 | ~19 min compose+script | 12,049 | ~38k/hr | ~0 min | gap-discovery via done-vs-all diff found the skipped 論9–16 block; guide parser double-checked against all 109 files |
 
 ## 2. Methods of attack (what actually works, measured)
 

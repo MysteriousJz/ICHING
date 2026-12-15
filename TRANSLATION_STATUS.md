@@ -32,6 +32,8 @@
 | 黃帝內經/素問 — 論 48–53 (大奇, 脈解, 刺要, 刺齊, 刺禁, 刺志) | 黃帝內經/素問 | 44/81 | 2,694 | ✅ done (S-med-3) | ✅ |
 | 黃帝內經/素問 — 論 54–59 (鍼解, 長刺節, 皮部, 經絡, 氣穴, 氣府) | 黃帝內經/素問 | 50/81 | 3,303 | ✅ done (S-med-3) | ✅ |
 | 黃帝內經/素問 — 論 60–62 (骨空, 水熱穴, 調經) | 黃帝內經/素問 | 53/81 | 3,672 | ✅ done (S-med-3) | ✅ |
+| 黃帝內經/素問 — 論 9–16 backfill + 24 + 63–65 (六節藏象…標本病傳) | 黃帝內經/素問 | 65/81 | 7,862 | ✅ done (S-med-4) | ✅ |
+| 黃帝內經/素問 — 論 75–81 scholastic block (著至教…解精微) | 黃帝內經/素問 | 72/81 | 4,187 | ✅ done (S-med-4) | ✅ |
 
 ---
 
@@ -131,4 +133,5 @@ Each session targets ≤ ~18.6k Han chars (< 1 hr). Within multi-juan books, ses
 | 3 | 2026-11-30 | Sarah | 焦氏易林注: **juan 3 + juan 4 complete** (小畜之, 屯之 cycles) — 1.5× pilot; 130/130 ZH verified identical; ~5 min verify+commit overhead | next: S4, juan 5–6 | 10,919 | 0 |
 | S-med-1 | 2026-12-06 | Sarah | **QUEUE JUMP per Joey:** 黃帝內經/素問 opening run (論 1–8) complete — 8 files, 40/40 ZH verified identical. Medical rate measured: ~7 min/file → faster than conservative estimate | next: 素問 論 9–16 (脈要精微論 etc.) | 6,682 | 1 |
 | S-med-2 | 2026-12-06 | Sarah | **45-min push:** 素問 論 17–23, 25 (8 files, 8,832 han) + 論 26–33 (8 files, 5,699 han) = **16 more discourses**, 145/145 ZH verified identical (3 dropped-tail patches caught+fixed by checker). Running total 素問: **24/81**. | next: 素問 論 34–40 (刺論, 瘧論, 氣厥論, 欬論, 舉痛論, 腹中論, 刺腰痛) | 14,531 | 2 |
+| S-med-4 | 2026-12-15 | Sarah | 素問 論 9–16 backfill, 24, 63–65, 75–81 = **19 discourses** (12,049 han, 91 sections, all verified zero-repair). Suwen now **72/81** — only the 運氣 block (7 大論) + 2 遺篇 remain. Also delivered **AUDIOBOOK_TTS_GUIDE.md** (parser contract + translated-vs-not snapshot) for the TTS agent; guide parser validated against all 109 en/ files (1,097 sections). | next: the 運氣 seven 大論 (天元紀, 五運行, 六微旨, 氣交變, 五常政, 六元正紀, 至真要 — dense, ~30k han, expect ~2 sessions) + 刺法論/本病論 | 12,049 | 4 |
 | S-med-3 | 2026-12-15 | Sarah | **~50-min push (as much as possible):** 素問 論 34–62 = **29 discourses in one session** (逆調論…調經論), 153/153 sections ZH-verified identical, zero repairs needed this time (assemble-from-JSON method → no hand-copied ZH). Running total 素問: **53/81** (~65%). Rate this session: ~20.2k han in ~31 min ≈ **39k han/hr** (small-dialogue chapters are much faster than the doctrinal core). | next: 素問 論 63–65+ (繆刺論, 四時刺逆從論, 標本病傳論, then 天元紀大論 and the 運氣 block) | 20,157 | 3 |

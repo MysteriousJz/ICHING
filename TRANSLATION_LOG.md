@@ -232,3 +232,14 @@ All 11 Miscellaneous Chapters translated into `雜篇/en/` (2026-11-22, requeste
 - `[uncertain]` flags this session: 12 (all annotated in per-file translator's notes; the 鍼解 §5 gloss-tangle and 氣府論 count-reconciliation are flagged as the chapter's own textual problems, not translation failures).
 - Running total: **素問 53/81 discourses**. Remaining 28: 繆刺論, 四時刺逆從論, 標本病傳論, 著至教論, 示從容論, 疏五過論, 徵四失論, 陰陽類論, 方盛衰論, 解精微論 (scholastic block 63–72), 天元紀大論, 五運行大論, 六微旨大論, 氣交變大論, 五常政大論, 六元正紀大論, 至真要大論 (the seven 運氣大論 66–74), 刺法論, 本病論 (the two "lost" chapters), 湯液醪醴論, 玉版論要, 診要經終論, 脈解(done? no—49 done)… verify against tracker at next session.
 - Checkpoint for resume: **素問 論 63–65** (繆刺論, 四時刺逆從論, 標本病傳論) and onward.
+
+---
+
+## Session entry 11 — S-med-4: 素問 backfill + scholastic block + TTS guide (2026-12-15)
+
+- Joey asked for (a) the next set and (b) a navigation document for a second agent who will produce TTS audio from the translations.
+- **Discovered and repaired a coverage gap:** 論 9–16 (六節藏象論, 五藏生成, 五藏別論, 異法方宜論, 移精變氣論, 湯液醪醴論, 玉版論要, 診要經終論) had been skipped between S-med-1 and S-med-2; now translated. Also 血氣形志 (24), 繆刺論 (63), 四時刺逆從論 (64), 標本病傳論 (65), and the whole scholastic block 75–81 (著至教論, 示從容論, 疏五過論, 徵四失論, 陰陽類論, 方盛衰論, 解精微論).
+- **19 discourses, 12,049 Han, 91 sections, all ZH-verified identical, zero repairs.** Suwen: **72/81**.
+- **Deliverable 2: AUDIOBOOK_TTS_GUIDE.md** — repo layout, file-format contract with hard invariants, validated Python parser sketch, TTS segmentation/lexicon recommendations, and a translated-vs-not snapshot table. The guide's parser was run against all 109 en/ files (1,097 sections) with zero failures. Caught and documented the 焦氏易林注 heading variant (`## Section N (hexagram)` + Preface block).
+- `[uncertain]` flags: 9 across the batch (noted per file).
+- Checkpoint for resume: **the seven 運氣大論** (天元紀大論, 五運行大論, 六微旨大論, 氣交變大論, 五常政大論, 六元正紀大論, 至真要大論) + 遺篇 刺法論/本病論. These are the densest chapters of the Suwen (~30k Han) — estimate 2 sessions. After that: 靈樞經 (81 chapters).
