@@ -1,0 +1,32 @@
+# Discourse on Cough (欬論) — Suwen 38
+Source: Huangdi Neijing _ Suwen _ 欬論 - Chinese Text Project.html
+Status: complete (4 sections). Conventions as before; additions: 欬 → "cough"; 合 (of vessels) → "the confluence [point]"; 俞 → "the transport [point]".
+
+## Section 1
+
+**ZH:** 黃帝問曰：肺之令人欬，何也。歧伯對曰：五藏六府，皆令人欬，非獨肺也。帝曰：願聞其狀。歧伯曰：皮毛者，肺之合也，皮毛先受邪氣，邪氣以從其合也。其寒飲食入胃，從肺脈上至於肺，則肺寒，肺寒則外內合，邪因而客之，則為肺欬。五藏各以其時受病，非其時，各傳以與之。人與天地相參，故五藏各以治，時感於寒，則受病，微則為欬，甚者為泄為痛。乘秋則肺先受邪，乘春則肝先受之，乘夏則心先受之，乘至陰則脾先受之，乘冬則腎先受之。
+**PY:** huáng dì wèn yuē： fèi zhī lìng rén kài， hé yě。 qí bó duì yuē： wǔ zàng liù fǔ， jiē lìng rén kài， fēi dú fèi yě。 dì yuē： yuàn wén qí zhuàng。 qí bó yuē： pí máo zhě， fèi zhī hé yě， pí máo xiān shòu xié qì， xié qì yǐ cóng qí hé yě。 qí hán yǐn shí rù wèi， cóng fèi mài shàng zhì yú fèi， zé fèi hán， fèi hán zé wài nèi hé， xié yīn ér kè zhī， zé wèi fèi kài。 wǔ cáng gè yǐ qí shí shòu bìng， fēi qí shí， gè chuán yǐ yǔ zhī。 rén yǔ tiān dì xiāng cān， gù wǔ cáng gè yǐ zhì， shí gǎn yú hán， zé shòu bìng， wēi zé wèi kài， shèn zhě wèi xiè wèi tòng。 chéng qiū zé fèi xiān shòu xié， chéng chūn zé gān xiān shòu zhī， chéng xià zé xīn xiān shòu zhī， chéng zhì yīn zé pí xiān shòu zhī， chéng dōng zé shèn xiān shòu zhī。
+**EN:** The Yellow Emperor asked: "The lungs make a person cough — why?" Qibo answered: "All five depots and six bowels can make a person cough — not the lungs alone." The Emperor said: "I wish to hear their forms." Qibo said: "The skin and hair are the counterpart (合) of the lungs; the skin and hair first receive the evil qi, and the evil qi follows on to its counterpart. When cold drink and food enter the stomach, [their qi] rises by the lung vessel up to the lungs and the lungs grow cold; when the lungs are cold, outside and inside join, the evil takes lodging there, and there is lung cough. Each of the five depots receives illness in its own season; out of its season, each transmits it on to [the lungs]. Man stands in triad with heaven and earth; therefore each of the five depots, in its rule, is touched by cold in its season and receives illness: if slight, it makes a cough; if severe, it makes diarrhea or pain. Riding on autumn, the lungs first receive the evil; riding on spring, the liver first receives it; riding on summer, the heart first receives it; riding on utmost yin, the spleen first receives it; riding on winter, the kidneys first receive it."
+
+## Section 2
+
+**ZH:** 帝曰：何以異之。歧伯曰：肺欬之狀，欬而喘息有音，甚則唾血。心欬之狀，欬則心痛。喉中介介如梗狀，甚則咽腫喉痺。肝欬之狀，欬則兩脇下痛，甚則不可以轉，轉則兩胠下滿。脾欬之狀，欬則右脇下痛陰陰引肩背，甚則不可以動，動則欬劇。腎欬之狀，欬則腰背相引而痛，甚則欬涎。
+**PY:** dì yuē： hé yǐ yì zhī。 qí bó yuē： fèi kài zhī zhuàng， kài ér chuǎn xī yǒu yīn， shèn zé tuò xuè。 xīn kài zhī zhuàng， kài zé xīn tòng。 hóu zhōng jiè jiè rú gěng zhuàng， shèn zé yàn zhǒng hóu bì。 gān kài zhī zhuàng， kài zé liǎng xié xià tòng， shèn zé bù kě yǐ zhuǎn， zhuǎn zé liǎng qū xià mǎn。 pí kài zhī zhuàng， kài zé yòu xié xià tòng yīn yīn yǐn jiān bèi， shèn zé bù kě yǐ dòng， dòng zé kài jù。 shèn kài zhī zhuàng， kài zé yāo bèi xiāng yǐn ér tòng， shèn zé kài xián。
+**EN:** The Emperor said: "How does one distinguish them?" Qibo said: "The form of lung cough: coughing with panting breath that has a sound; when severe, spitting of blood. The form of heart cough: on coughing, the heart aches; within the throat a catch, as though something were stuck there; when severe, the throat swells and is blocked. The form of liver cough: on coughing, pain beneath both flanks; when severe, one cannot turn, and turning brings fullness beneath both qū (兩胠, the armpit-ribs). The form of spleen cough: on coughing, pain beneath the right flank, dimly drawing upon the shoulder and back; when severe, one cannot move, for moving makes the cough violent. The form of kidney cough: on coughing, the lower back and back draw upon one another in pain; when severe, coughing up of spittle."
+
+## Section 3
+
+**ZH:** 帝曰：六府之欬柰何，安所受病。歧伯曰：五藏之久欬，乃移於六府，脾欬不已，則胃受之，胃欬之狀，欬而嘔，嘔甚則長蟲出。肝欬不已，則膽受之，膽欬之狀，欬嘔膽汁，肺欬不已，則大腸受之，大腸欬狀，欬而遺失。心欬不已，則小腸受之，小腸欬狀，欬而失氣，氣與欬俱失。腎欬不已，則膀胱受之，膀胱欬狀，欬而遺溺。久欬不已，則三焦受之，三焦欬狀，欬而腹滿，不欲食飲，此皆聚於胃，關於肺，使人多涕唾而面浮腫氣逆也。
+**PY:** dì yuē： liù fǔ zhī kài nài hé， ān suǒ shòu bìng。 qí bó yuē： wǔ cáng zhī jiǔ kài， nǎi yí yú liù fǔ， pí kài bù yǐ， zé wèi shòu zhī， wèi kài zhī zhuàng， kài ér ǒu， ǒu shèn zé zhǎng chóng chū。 gān kài bù yǐ， zé dǎn shòu zhī， dǎn kài zhī zhuàng， kài ǒu dǎn zhī， fèi kài bù yǐ， zé dà cháng shòu zhī， dà cháng kài zhuàng， kài ér yí shī。 xīn kài bù yǐ， zé xiǎo cháng shòu zhī， xiǎo cháng kài zhuàng， kài ér shī qì， qì yǔ kài jù shī。 shèn kài bù yǐ， zé páng guāng shòu zhī， páng guāng kài zhuàng， kài ér yí nì。 jiǔ kài bù yǐ， zé sān jiāo shòu zhī， sān jiāo kài zhuàng， kài ér fù mǎn， bù yù shí yǐn， cǐ jiē jù yú wèi， guān yú fèi， shǐ rén duō tì tuò ér miàn fú zhǒng qì nì yě。
+**EN:** The Emperor said: "What of the coughs of the six bowels? From what do they receive illness?" Qibo said: "When a depot's cough has lasted long, it shifts to the bowels. When spleen cough does not cease, the stomach receives it; the form of stomach cough: coughing with vomiting, and when the vomiting is severe, long worms come out. When liver cough does not cease, the gallbladder receives it; the form of gallbladder cough: coughing and vomiting of gall fluid. When lung cough does not cease, the large intestine receives it; the form of large-intestine cough: coughing with loss [of stool]. When heart cough does not cease, the small intestine receives it; the form of small-intestine cough: coughing with loss of air — the air is lost together with the cough. When kidney cough does not cease, the bladder receives it; the form of bladder cough: coughing with loss of urine. When cough has lasted long without ceasing, the triple burner receives it; the form of triple-burner cough: coughing with the abdomen full and no desire to eat or drink. All of these gather in the stomach and pass through the lungs, making a person have much snivel and spittle, with the face puffy and swollen and the qi in counterflow."
+
+## Section 4
+
+**ZH:** 帝曰：治之柰何。歧伯曰：治藏者，治其俞，治府者，治其合。浮腫者，治其經。帝曰：善。
+**PY:** dì yuē： zhì zhī nài hé。 qí bó yuē： zhì cáng zhě， zhì qí yú， zhì fǔ zhě， zhì qí hé。 fú zhǒng zhě， zhì qí jīng。 dì yuē： shàn。
+**EN:** The Emperor said: "How is one to treat them?" Qibo said: "For a depot, treat its transport (俞); for a bowel, treat its confluence (合); for puffy swelling, treat the channel." The Emperor said: "Good."
+
+## Translator's Note
+
+- 乘至陰 (§1) read as "riding on utmost yin" — the spleen's season, late summer.
+- `[uncertain]` flags: 0.
