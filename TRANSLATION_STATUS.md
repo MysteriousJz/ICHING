@@ -4,7 +4,7 @@
 
 1. **This file is the single source of truth** for what is translated and what is not. Before any session, the worker MUST read it; after any session, the worker MUST update it in the same commit as the translations. Never begin work on any row not marked `⬜` without first checking its status here.
 2. **Output location:** each book's translations live in `<book-dir>/en/`. One `.en.md` per source file, same basename.
-3. **Output format (from 2026-11-23 onward):** per section — `**ZH:**` (original Chinese, verbatim), `**PY:**` (pinyin with tone marks), `**EN:**` (English translation). The Zhuangzi chapters completed before this policy retain ZH/EN only; pinyin backfill is tracked below as its own task.
+3. **Output format (from 2026-11-23 onward):** per section — `**ZH:**` (original Chinese, verbatim), `**PY:**` (pinyin with tone marks), `**EN:**` (English translation). All completed Zhuangzi chapters have since received the PY backfill and now use the full ZH/PY/EN format.
 4. **Fidelity:** every `**ZH:**` block must remain character-identical to its source `ctext` cell (verified by script before commit). Embedded modern editorial notes (e.g. `○…, 依宋元本` variant-collation notes in commentaries) are kept in ZH but omitted from EN, and the omission is recorded in the file's translator's note.
 5. **No double translation:** a row marked `✅` or `🟡` is locked/completed (or in progress); pick `⬜` rows only, in schedule order unless Joey directs otherwise.
 6. **Rate basis:** 18,600 Han chars/hr calibrated midpoint (3.2 min/1k), from the completed Zhuangzi.
@@ -34,6 +34,7 @@
 | 黃帝內經/素問 — 論 60–62 (骨空, 水熱穴, 調經) | 黃帝內經/素問 | 53/81 | 3,672 | ✅ done (S-med-3) | ✅ |
 | 黃帝內經/素問 — 論 9–16 backfill + 24 + 63–65 (六節藏象…標本病傳) | 黃帝內經/素問 | 65/81 | 7,862 | ✅ done (S-med-4) | ✅ |
 | 黃帝內經/素問 — 論 75–81 scholastic block (著至教…解精微) | 黃帝內經/素問 | 72/81 | 4,187 | ✅ done (S-med-4) | ✅ |
+| 黃帝內經/素問 — final 9: 論 66–74 運氣大論 + 72–73 遺篇 | 黃帝內經/素問 | **81/81 — BOOK COMPLETE** | 34,823 | ✅ done (S-med-5) | ✅ |
 
 ---
 
@@ -61,9 +62,9 @@ Each session targets ≤ ~18.6k Han chars (< 1 hr). Within multi-juan books, ses
 
 | Session | Work item | Est. Han | Status |
 |---|---|---|---|
-| S10 | 黃帝內經/素問 — files 1–20 | ~22k | ⬜ |
-| S11 | 黃帝內經/素問 — files 21–45 | ~24k | ⬜ |
-| S12 | 黃帝內經/素問 — files 46–81 + verify | ~42k | ⬜ |
+| S10 | 黃帝內經/素問 — files 1–20 | ~22k | ✅ complete (S-med-1/2) |
+| S11 | 黃帝內經/素問 — files 21–45 | ~24k | ✅ complete (S-med-2/3) |
+| S12 | 黃帝內經/素問 — files 46–81 + verify | ~42k | ✅ complete (S-med-3/4/5) |
 | S13 | 黃帝內經/靈樞經 — files 1–40 | ~32k | ⬜ |
 | S14 | 黃帝內經/靈樞經 — files 41–81 + verify | ~33k | ⬜ |
 
@@ -115,7 +116,7 @@ Each session targets ≤ ~18.6k Han chars (< 1 hr). Within multi-juan books, ses
 
 | Task | Status |
 |---|---|
-| Pinyin backfill for 莊子 (33 chapters, ZH→PY lines per section) | ⬜ |
+| Pinyin backfill for 莊子 (33 chapters, ZH→PY lines per section) | ✅ complete (463/463 sections) |
 
 ---
 
@@ -134,4 +135,5 @@ Each session targets ≤ ~18.6k Han chars (< 1 hr). Within multi-juan books, ses
 | S-med-1 | 2026-12-06 | Sarah | **QUEUE JUMP per Joey:** 黃帝內經/素問 opening run (論 1–8) complete — 8 files, 40/40 ZH verified identical. Medical rate measured: ~7 min/file → faster than conservative estimate | next: 素問 論 9–16 (脈要精微論 etc.) | 6,682 | 1 |
 | S-med-2 | 2026-12-06 | Sarah | **45-min push:** 素問 論 17–23, 25 (8 files, 8,832 han) + 論 26–33 (8 files, 5,699 han) = **16 more discourses**, 145/145 ZH verified identical (3 dropped-tail patches caught+fixed by checker). Running total 素問: **24/81**. | next: 素問 論 34–40 (刺論, 瘧論, 氣厥論, 欬論, 舉痛論, 腹中論, 刺腰痛) | 14,531 | 2 |
 | S-med-4 | 2026-12-15 | Sarah | 素問 論 9–16 backfill, 24, 63–65, 75–81 = **19 discourses** (12,049 han, 91 sections, all verified zero-repair). Suwen now **72/81** — only the 運氣 block (7 大論) + 2 遺篇 remain. Also delivered **AUDIOBOOK_TTS_GUIDE.md** (parser contract + translated-vs-not snapshot) for the TTS agent; guide parser validated against all 109 en/ files (1,097 sections). | next: the 運氣 seven 大論 (天元紀, 五運行, 六微旨, 氣交變, 五常政, 六元正紀, 至真要 — dense, ~30k han, expect ~2 sessions) + 刺法論/本病論 | 12,049 | 4 |
+| S-med-5 | 2026-12-20 | Sarah + 5 parallel workers | **素問 COMPLETE 81/81:** final nine discourses (論 66–74 + 遺篇), 34,823 han, 256 sections. Whole-book verification: 81 files / 630 sections / 88,217 han, zero ZH mismatches, no empty EN. 39 inline `[uncertain]` flags documented. | next: **S13 靈樞經** (81 chapters / 64,889 han), begin in textual order | 34,823 | 39 |
 | S-med-3 | 2026-12-15 | Sarah | **~50-min push (as much as possible):** 素問 論 34–62 = **29 discourses in one session** (逆調論…調經論), 153/153 sections ZH-verified identical, zero repairs needed this time (assemble-from-JSON method → no hand-copied ZH). Running total 素問: **53/81** (~65%). Rate this session: ~20.2k han in ~31 min ≈ **39k han/hr** (small-dialogue chapters are much faster than the doctrinal core). | next: 素問 論 63–65+ (繆刺論, 四時刺逆從論, 標本病傳論, then 天元紀大論 and the 運氣 block) | 20,157 | 3 |

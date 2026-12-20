@@ -243,3 +243,14 @@ All 11 Miscellaneous Chapters translated into `雜篇/en/` (2026-11-22, requeste
 - **Deliverable 2: AUDIOBOOK_TTS_GUIDE.md** — repo layout, file-format contract with hard invariants, validated Python parser sketch, TTS segmentation/lexicon recommendations, and a translated-vs-not snapshot table. The guide's parser was run against all 109 en/ files (1,097 sections) with zero failures. Caught and documented the 焦氏易林注 heading variant (`## Section N (hexagram)` + Preface block).
 - `[uncertain]` flags: 9 across the batch (noted per file).
 - Checkpoint for resume: **the seven 運氣大論** (天元紀大論, 五運行大論, 六微旨大論, 氣交變大論, 五常政大論, 六元正紀大論, 至真要大論) + 遺篇 刺法論/本病論. These are the densest chapters of the Suwen (~30k Han) — estimate 2 sessions. After that: 靈樞經 (81 chapters).
+
+---
+
+## Session entry 12 — S-med-5: 素問 COMPLETE (all 81 discourses) (2026-12-20)
+
+- Joey asked for the next segment and a push to finish it all. Delivered the entire remaining set: **天元紀大論, 五運行大論, 六微旨大論, 氣交變大論, 五常政大論, 六元正紀大論, 至真要大論, 刺法論, 本病論** — **34,823 Han, 256 sections**, full ZH/PY/EN.
+- **素問 is complete: 81/81 discourses.** Independent whole-book verification: **81 files / 630 sections / 88,217 source Han / ~117,849 English words**, every ZH block character-identical to its source cell, ZH/PY/EN counts equal, no empty EN blocks.
+- Method: five parallel chapter-level workstreams. Main translated 論 66–68 (4,828 Han); parallel workers supplied the other six chapters (29,995 Han). The main agent independently re-verified every delegated file against the original HTML before commit. Generation + verification took ~8 minutes wall-clock; this is a **parallel orchestration result, not a comparable solo Han/hr rate**.
+- Quality self-assessment: 39 inline `[uncertain]` flags across the final nine files, all explained in translator's notes; most concern received-text corruptions/lacunae and ancient calendrical technicalities. No source omissions or truncated sections. A human reviewer should prioritize 六元正紀大論's year tables and 至真要大論's treatment rules.
+- `AUDIOBOOK_TTS_GUIDE.md` updated: Suwen moved to the fully translated table; parser snapshot now 118 files / 1,353 sections.
+- **Next:** 靈樞經 (81 chapters, 64,889 Han), in textual order, followed by 傷寒論 → 金匱要略 → 難經 per the canonical schedule.

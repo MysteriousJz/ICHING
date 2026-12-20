@@ -14,7 +14,7 @@ The repo is a library of books from the Chinese Text Project (ctext.org) capture
 ├── 道可道/莊子/外篇/en/   ← Zhuangzi Outer Chapters (15 files) ✅ COMPLETE
 ├── 道可道/莊子/雜篇/en/   ← Zhuangzi Miscellaneous (11 files)  ✅ COMPLETE
 ├── 焦氏易林注/en/         ← Jiao's Yilin commentary (4/16 juans) 🟡 partial
-├── 黃帝內經/素問/en/      ← Huangdi Neijing Suwen (72/81)      🟡 nearly complete
+├── 黃帝內經/素問/en/      ← Huangdi Neijing Suwen (81/81)     ✅ COMPLETE
 ├── TRANSLATION_STATUS.md  ← CANONICAL progress tracker (read first)
 ├── TRANSLATION_LOG.md     ← per-session metrics
 ├── CORPUS_PARAMETRIZATION.md ← full-corpus survey (per-book Han counts)
@@ -94,7 +94,7 @@ def parse_en_md(path):
 - **Chinese terms kept in-line** look like `nüe (瘧)` or `the Wind Palace (風府)` — the parenthetical graph is for print; strip `（[^）]*）`/`\([^)]*[\u4e00-\u9fff][^)]*\)` for TTS so the voice doesn't hit untranslatable characters.
 - **Romanized words to pre-seed in your TTS lexicon** (frequent): Dao ("dow"), qi ("chee"), yin, yang, Qibo ("chee-baw"), Leigong ("lay-gong"), nüe ("nwe-eh"), dan, jue, bi, wei, chan/zhen/li/divine stems jia-yi-bing-ding-wu-ji-geng-xin-ren-gui (pronounced as written, roughly: "jyah ee bing ding woo jee gung shin run gway").
 
-## 4. What is translated vs. not (as of 2026-12-15, branch `copilot/zhuangzi-inner-chapters-translation`, PR #3)
+## 4. What is translated vs. not (as of 2026-12-20, branch `copilot/zhuangzi-inner-chapters-translation`, PR #3)
 
 ### ✅ Fully translated books (safe to produce end-to-end)
 
@@ -103,12 +103,12 @@ def parse_en_md(path):
 | 莊子 Zhuangzi — Inner Chapters | `道可道/莊子/內篇/en/` | 7 | 63 | 13,793 |
 | 莊子 Zhuangzi — Outer Chapters | `道可道/莊子/外篇/en/` | 15 | 203 | 28,046 |
 | 莊子 Zhuangzi — Miscellaneous | `道可道/莊子/雜篇/en/` | 11 | 197 | 23,341 |
+| 黃帝內經/素問 Suwen | `黃帝內經/素問/en/` | **81 — COMPLETE** | **630** | **88,217** |
 
 ### 🟡 Partially translated
 
 | Book | Path | Done | Remaining | Notes |
 |---|---|---|---|---|
-| 黃帝內經/素問 Suwen | `黃帝內經/素問/en/` | **72/81 discourses** | 9 files: 天元紀大論, 五運行大論, 六微旨大論, 氣交變大論, 五常政大論, 六元正紀大論, 至真要大論 (the 運氣 cosmology block), plus 刺法論, 本病論 (遺篇) | Filenames in `en/` match source names exactly — intersect directory listings to find the gap |
 | 焦氏易林注 | `焦氏易林注/en/` | 4/16 juans （卷一–卷四） | juans 5–16 | Each juan = 序 + 64 verse sections |
 
 ### ❌ Not yet translated (do not attempt TTS — source only)
@@ -119,7 +119,7 @@ def parse_en_md(path):
 
 - `[uncertain: …]` flags appear inside a few EN strings where the classical text is genuinely ambiguous — keep or strip at your discretion (a regex `\[uncertain: [^\]]*\]` removes them).
 - Translator's Notes list per-file glossary decisions and textual problems; useful for a "translator's commentary" bonus track, not for main narration.
-- The relaxed parser above was validated against **all** current `en/` folders (109 files, 1,097 sections) on 2026-12-15 — every file parses with zero failures.
+- The relaxed parser above was validated against **all** current `en/` folders (118 files, 1,353 sections) on 2026-12-20 — every file parses with zero failures.
 - Character encoding is UTF-8 everywhere. Pinyin uses Unicode combining tone marks precomposed (ā á ǎ à etc.).
 
-*Guide version 1 — written 2026-12-15 by the translation agent (Sarah). Update the §4 snapshot from TRANSLATION_STATUS.md as books complete.*
+*Guide version 2 — updated 2026-12-20 by the translation agent (Sarah). Update the §4 snapshot from TRANSLATION_STATUS.md as books complete.*
