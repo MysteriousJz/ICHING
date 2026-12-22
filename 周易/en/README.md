@@ -1,6 +1,6 @@
 # Composite Hexagram Editions — Structural Index
 
-**Complete and validated: 48/64.** Pending entries are shown so the whole King Wen sequence remains navigable.
+**Complete and validated: 60/64.** Pending entries are shown so the whole King Wen sequence remains navigable.
 
 Upper/lower trigram labels: Sky, earth, Thunder, Wind, Water, Fire, Mountain, Lake. No hexagram names are used.
 
@@ -42,24 +42,24 @@ Upper/lower trigram labels: Sky, earth, Thunder, Wind, Water, Fire, Mountain, La
 | 34 | Thunder / Sky | #34 (Thunder/Sky) — [Open edition](hexagram_34.en.md) |
 | 35 | Fire / earth | #35 (Fire/earth) — Pending |
 | 36 | earth / Fire | #36 (earth/Fire) — Pending |
-| 37 | Wind / Fire | #37 (Wind/Fire) — Pending |
-| 38 | Fire / Lake | #38 (Fire/Lake) — Pending |
+| 37 | Wind / Fire | #37 (Wind/Fire) — [Open edition](hexagram_37.en.md) |
+| 38 | Fire / Lake | #38 (Fire/Lake) — [Open edition](hexagram_38.en.md) |
 | 39 | Water / Mountain | #39 (Water/Mountain) — [Open edition](hexagram_39.en.md) |
 | 40 | Thunder / Water | #40 (Thunder/Water) — [Open edition](hexagram_40.en.md) |
 | 41 | Mountain / Lake | #41 (Mountain/Lake) — Pending |
 | 42 | Wind / Thunder | #42 (Wind/Thunder) — Pending |
-| 43 | Lake / Sky | #43 (Lake/Sky) — Pending |
-| 44 | Sky / Wind | #44 (Sky/Wind) — Pending |
+| 43 | Lake / Sky | #43 (Lake/Sky) — [Open edition](hexagram_43.en.md) |
+| 44 | Sky / Wind | #44 (Sky/Wind) — [Open edition](hexagram_44.en.md) |
 | 45 | Lake / earth | #45 (Lake/earth) — [Open edition](hexagram_45.en.md) |
 | 46 | earth / Wind | #46 (earth/Wind) — [Open edition](hexagram_46.en.md) |
-| 47 | Lake / Water | #47 (Lake/Water) — Pending |
-| 48 | Water / Wind | #48 (Water/Wind) — Pending |
+| 47 | Lake / Water | #47 (Lake/Water) — [Open edition](hexagram_47.en.md) |
+| 48 | Water / Wind | #48 (Water/Wind) — [Open edition](hexagram_48.en.md) |
 | 49 | Lake / Fire | #49 (Lake/Fire) — [Open edition](hexagram_49.en.md) |
 | 50 | Fire / Wind | #50 (Fire/Wind) — [Open edition](hexagram_50.en.md) |
-| 51 | Thunder / Thunder | #51 (Thunder/Thunder) — Pending |
-| 52 | Mountain / Mountain | #52 (Mountain/Mountain) — Pending |
-| 53 | Wind / Mountain | #53 (Wind/Mountain) — Pending |
-| 54 | Thunder / Lake | #54 (Thunder/Lake) — Pending |
+| 51 | Thunder / Thunder | #51 (Thunder/Thunder) — [Open edition](hexagram_51.en.md) |
+| 52 | Mountain / Mountain | #52 (Mountain/Mountain) — [Open edition](hexagram_52.en.md) |
+| 53 | Wind / Mountain | #53 (Wind/Mountain) — [Open edition](hexagram_53.en.md) |
+| 54 | Thunder / Lake | #54 (Thunder/Lake) — [Open edition](hexagram_54.en.md) |
 | 55 | Thunder / Fire | #55 (Thunder/Fire) — [Open edition](hexagram_55.en.md) |
 | 56 | Fire / Mountain | #56 (Fire/Mountain) — [Open edition](hexagram_56.en.md) |
 | 57 | Wind / Wind | #57 (Wind/Wind) — [Open edition](hexagram_57.en.md) |
@@ -68,7 +68,7 @@ Upper/lower trigram labels: Sky, earth, Thunder, Wind, Water, Fire, Mountain, La
 | 60 | Water / Lake | #60 (Water/Lake) — [Open edition](hexagram_60.en.md) |
 | 61 | Wind / Lake | #61 (Wind/Lake) — [Open edition](hexagram_61.en.md) |
 | 62 | Thunder / Mountain | #62 (Thunder/Mountain) — [Open edition](hexagram_62.en.md) |
-| 63 | Water / Fire | #63 (Water/Fire) — Pending |
-| 64 | Fire / Water | #64 (Fire/Water) — Pending |
+| 63 | Water / Fire | #63 (Water/Fire) — [Open edition](hexagram_63.en.md) |
+| 64 | Fire / Water | #64 (Fire/Water) — [Open edition](hexagram_64.en.md) |
 
 Every completed edition preserves DeKorne's Notes & Paraphrases and contains all 64 Forest transformations with source-aligned annotations and reading keys.
