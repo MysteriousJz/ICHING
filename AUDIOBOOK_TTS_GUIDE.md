@@ -15,6 +15,7 @@ The repo is a library of books from the Chinese Text Project (ctext.org) capture
 ├── 道可道/莊子/雜篇/en/   ← Zhuangzi Miscellaneous (11 files)  ✅ COMPLETE
 ├── 焦氏易林注/en/         ← Jiao's Yilin commentary (4/16 juans) 🟡 partial
 ├── 黃帝內經/素問/en/      ← Huangdi Neijing Suwen (81/81)     ✅ COMPLETE
+├── 周易/en/               ← Composite hexagram editions (12/64) 🟡 separate schema
 ├── TRANSLATION_STATUS.md  ← CANONICAL progress tracker (read first)
 ├── TRANSLATION_LOG.md     ← per-session metrics
 ├── CORPUS_PARAMETRIZATION.md ← full-corpus survey (per-book Han counts)
@@ -23,9 +24,11 @@ The repo is a library of books from the Chinese Text Project (ctext.org) capture
 
 Everything else in the repo (plain `.html` / `.html.txt` files outside `en/` folders) is **untranslated source** — do not feed it to TTS.
 
-## 2. File format contract (every `.en.md` file)
+## 2. File format contract (Zhuangzi, 焦氏易林注, and Suwen `.en.md` files)
 
-Every translated file has this exact shape:
+**Scope exception:** the composite hexagram editions in `周易/en/` use a richer, different schema documented in `HEXAGRAM_EDITION_STATUS.md`; do not run the parser below on them. Their narration units are the DeKorne paragraphs and each Forest transformation's EN verse/annotation/reading-key blocks.
+
+Every file covered by this section has this exact shape:
 
 ```markdown
 # <English Title> (<Chinese title>) — <Book/chapter locator>
@@ -110,6 +113,7 @@ def parse_en_md(path):
 | Book | Path | Done | Remaining | Notes |
 |---|---|---|---|---|
 | 焦氏易林注 | `焦氏易林注/en/` | 4/16 juans （卷一–卷四） | juans 5–16 | Each juan = 序 + 64 verse sections |
+| 周易 composite editions | `周易/en/` | **12/64 hexagrams** | 52 files | Separate richer schema; see `HEXAGRAM_EDITION_STATUS.md` and `周易/en/README.md` |
 
 ### ❌ Not yet translated (do not attempt TTS — source only)
 
@@ -122,4 +126,4 @@ def parse_en_md(path):
 - The relaxed parser above was validated against **all** current `en/` folders (118 files, 1,353 sections) on 2026-12-20 — every file parses with zero failures.
 - Character encoding is UTF-8 everywhere. Pinyin uses Unicode combining tone marks precomposed (ā á ǎ à etc.).
 
-*Guide version 2 — updated 2026-12-20 by the translation agent (Sarah). Update the §4 snapshot from TRANSLATION_STATUS.md as books complete.*
+*Guide version 3 — updated 2026-12-22 by the translation agent (Sarah). Update the §4 snapshot from TRANSLATION_STATUS.md as books complete; composite hexagram schema is tracked separately.*
