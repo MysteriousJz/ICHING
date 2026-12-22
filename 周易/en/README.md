@@ -1,6 +1,6 @@
 # Composite Hexagram Editions — Structural Index
 
-**Complete and validated: 28/64.** Pending entries are shown so the whole King Wen sequence remains navigable.
+**Complete and validated: 30/64.** Pending entries are shown so the whole King Wen sequence remains navigable.
 
 Upper/lower trigram labels: Sky, earth, Thunder, Wind, Water, Fire, Mountain, Lake. No hexagram names are used.
 
@@ -34,8 +34,8 @@ Upper/lower trigram labels: Sky, earth, Thunder, Wind, Water, Fire, Mountain, La
 | 26 | Mountain / Sky | #26 (Mountain/Sky) — [Open edition](hexagram_26.en.md) |
 | 27 | Mountain / Thunder | #27 (Mountain/Thunder) — [Open edition](hexagram_27.en.md) |
 | 28 | Lake / Wind | #28 (Lake/Wind) — [Open edition](hexagram_28.en.md) |
-| 29 | Water / Water | #29 (Water/Water) — Pending |
-| 30 | Fire / Fire | #30 (Fire/Fire) — Pending |
+| 29 | Water / Water | #29 (Water/Water) — [Open edition](hexagram_29.en.md) |
+| 30 | Fire / Fire | #30 (Fire/Fire) — [Open edition](hexagram_30.en.md) |
 | 31 | Lake / Mountain | #31 (Lake/Mountain) — Pending |
 | 32 | Thunder / Wind | #32 (Thunder/Wind) — Pending |
 | 33 | Sky / Mountain | #33 (Sky/Mountain) — Pending |
