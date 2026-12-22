@@ -254,3 +254,16 @@ All 11 Miscellaneous Chapters translated into `雜篇/en/` (2026-11-22, requeste
 - Quality self-assessment: 39 inline `[uncertain]` flags across the final nine files, all explained in translator's notes; most concern received-text corruptions/lacunae and ancient calendrical technicalities. No source omissions or truncated sections. A human reviewer should prioritize 六元正紀大論's year tables and 至真要大論's treatment rules.
 - `AUDIOBOOK_TTS_GUIDE.md` updated: Suwen moved to the fully translated table; parser snapshot now 118 files / 1,353 sections.
 - **Next:** 靈樞經 (81 chapters, 64,889 Han), in textual order, followed by 傷寒論 → 金匱要略 → 難經 per the canonical schedule.
+
+---
+
+## Session entry 13 — S-hex-1: Composite Hexagram Editions #1–32 (2026-12-22)
+
+- Joey commissioned many-angle English files for the 64 hexagrams, with structural titles, yin=night, yang=day, Heaven=Sky, Earth=earth, DeKorne base/notes retained, and special care for the Forest of Fates.
+- **Delivered 32 complete editions (#1–32)** in `周易/en/`, plus structural index `周易/en/README.md` and canonical continuation guide `HEXAGRAM_EDITION_STATUS.md`.
+- Coverage: **2,048/2,048 Forest verses and preserved annotations**, 651 Wang Bi entries, 22 Wenyan entries, one full Jing Fang entry per hexagram, canonical Chinese/pinyin, and DeKorne comparative translations + Notes & Paraphrases.
+- Source volume: **230,459 Han including annotated rows** (annotations repeat verses; not a unique-Han count). New English commentary: **~447,998 words excluding DeKorne**. Context: **1,846** explicit figure/cultural explanations; every Forest entry has a reading key.
+- Wall clock: **01:10:45–02:18 UTC (~68 min)** including pipeline construction, translation, audits, validation, and commits. Parallel chapter-level workers were used; this is not a solo Han/hour benchmark.
+- Quality: **504 uncertainty flags**, **17 substantial source variants**, **3 source annotation gaps** explicitly marked. No content was invented to fill gaps. Full 32-file source identity, target headings, entry counts, notes, and terminology checks passed.
+- Bottlenecks: Forest annotation volume and source defects (swapped/mislabeled rows, variant verses, missing rows, damaged glyphs). Label-first alignment was required; naive positional matching was unsafe. Artifact-directory differences among workers added minor collection overhead.
+- Next: **#33–36**, then #37–40 (gap #40→#48), #41–44, #45–48 (gap #46→#49), continuing through #64. Remaining estimate at the same parallel cadence: ~60–80 minutes including validation.
