@@ -1,6 +1,6 @@
 # Composite Hexagram Editions — Structural Index
 
-**Complete and validated: 60/64.** Pending entries are shown so the whole King Wen sequence remains navigable.
+**Complete and validated: 64/64.** Pending entries are shown so the whole King Wen sequence remains navigable.
 
 Upper/lower trigram labels: Sky, earth, Thunder, Wind, Water, Fire, Mountain, Lake. No hexagram names are used.
 
@@ -40,14 +40,14 @@ Upper/lower trigram labels: Sky, earth, Thunder, Wind, Water, Fire, Mountain, La
 | 32 | Thunder / Wind | #32 (Thunder/Wind) — [Open edition](hexagram_32.en.md) |
 | 33 | Sky / Mountain | #33 (Sky/Mountain) — [Open edition](hexagram_33.en.md) |
 | 34 | Thunder / Sky | #34 (Thunder/Sky) — [Open edition](hexagram_34.en.md) |
-| 35 | Fire / earth | #35 (Fire/earth) — Pending |
-| 36 | earth / Fire | #36 (earth/Fire) — Pending |
+| 35 | Fire / earth | #35 (Fire/earth) — [Open edition](hexagram_35.en.md) |
+| 36 | earth / Fire | #36 (earth/Fire) — [Open edition](hexagram_36.en.md) |
 | 37 | Wind / Fire | #37 (Wind/Fire) — [Open edition](hexagram_37.en.md) |
 | 38 | Fire / Lake | #38 (Fire/Lake) — [Open edition](hexagram_38.en.md) |
 | 39 | Water / Mountain | #39 (Water/Mountain) — [Open edition](hexagram_39.en.md) |
 | 40 | Thunder / Water | #40 (Thunder/Water) — [Open edition](hexagram_40.en.md) |
-| 41 | Mountain / Lake | #41 (Mountain/Lake) — Pending |
-| 42 | Wind / Thunder | #42 (Wind/Thunder) — Pending |
+| 41 | Mountain / Lake | #41 (Mountain/Lake) — [Open edition](hexagram_41.en.md) |
+| 42 | Wind / Thunder | #42 (Wind/Thunder) — [Open edition](hexagram_42.en.md) |
 | 43 | Lake / Sky | #43 (Lake/Sky) — [Open edition](hexagram_43.en.md) |
 | 44 | Sky / Wind | #44 (Sky/Wind) — [Open edition](hexagram_44.en.md) |
 | 45 | Lake / earth | #45 (Lake/earth) — [Open edition](hexagram_45.en.md) |
