@@ -1343,7 +1343,7 @@ English for the Judgment, Image, and line texts appears in the comparative editi
 
 ## Translator's Note
 
-- Coverage: 64/64 Forest verses and 64/64 full annotations; 17 Wang Bi entries; one complete Jing Fang entry; Wenyan entries: 0.
+- Coverage: 64/64 Forest verses; 64/64 annotated rows present in the source (gaps are explicitly marked); 17 Wang Bi entries; one complete Jing Fang entry; Wenyan entries: 0.
 - Forest uncertainty flags: 10. Each is attached to its transformation rather than silently resolved.
 - `○` collation remarks in the Chinese annotation are retained; meaningful variants are represented in the English annotation. The reading key distinguishes trigram-image evidence from historical/cultural explanation and from the translator's uncertainty.
 - DeKorne's comparative English remains a separate voice: it is not presented as a translation of Jing Fang, Wang Bi, or Jiao Yanshou.

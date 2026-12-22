@@ -159,6 +159,8 @@ def assemble(packet: dict, translation: dict, output_html: str) -> str:
             "",
             f"**Reading key:** {item['reading_key']}",
         ])
+        if not source.get("annotation_present", True):
+            lines.append("**Source note:** the annotated volume has no separate row for this transformation; only the verse is present. No annotation has been invented.")
         if item.get("figures_and_terms"):
             lines.append(f"**Figures and terms:** {item['figures_and_terms']}")
         if item.get("uncertain"):
@@ -166,10 +168,11 @@ def assemble(packet: dict, translation: dict, output_html: str) -> str:
         lines.append("")
 
     uncertain = [item for item in translation["forest"] if item.get("uncertain")]
+    annotations_present = sum(bool(source.get("annotation_present", True)) for source in packet["forest"])
     lines.extend([
         "## Translator's Note",
         "",
-        f"- Coverage: 64/64 Forest verses and 64/64 full annotations; {len(translation['wang_bi'])} Wang Bi entries; one complete Jing Fang entry; Wenyan entries: {len(wenyan)}.",
+        f"- Coverage: 64/64 Forest verses; {annotations_present}/64 annotated rows present in the source (gaps are explicitly marked); {len(translation['wang_bi'])} Wang Bi entries; one complete Jing Fang entry; Wenyan entries: {len(wenyan)}.",
         f"- Forest uncertainty flags: {len(uncertain)}. Each is attached to its transformation rather than silently resolved.",
         "- `○` collation remarks in the Chinese annotation are retained; meaningful variants are represented in the English annotation. The reading key distinguishes trigram-image evidence from historical/cultural explanation and from the translator's uncertainty.",
         "- DeKorne's comparative English remains a separate voice: it is not presented as a translation of Jing Fang, Wang Bi, or Jiao Yanshou.",

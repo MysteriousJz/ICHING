@@ -45,53 +45,43 @@ def verse_similarity(verse: str, annotation: str) -> float:
 
 
 def align_forest_rows(items, raw_rows, expected_names):
-    """Globally align verses to annotated rows, tolerating gaps and bad labels."""
-    count, raw_count = len(items), len(raw_rows)
-    negative = -1.0e9
-    gap_penalty = 0.25
-    scores = [[negative] * (raw_count + 1) for _ in range(count + 1)]
-    actions = [[None] * (raw_count + 1) for _ in range(count + 1)]
-    scores[0][0] = 0.0
-    for i in range(count + 1):
-        for j in range(raw_count + 1):
-            if i == 0 and j == 0:
-                continue
-            best, action = negative, None
-            if i > 0 and scores[i - 1][j] > negative:
-                candidate = scores[i - 1][j] - gap_penalty
-                if candidate > best:
-                    best, action = candidate, "root_gap"
-            if j > 0 and scores[i][j - 1] > negative:
-                candidate = scores[i][j - 1] - gap_penalty
-                if candidate > best:
-                    best, action = candidate, "raw_gap"
-            if i > 0 and j > 0 and scores[i - 1][j - 1] > negative:
-                similarity = verse_similarity(items[i - 1].text, raw_rows[j - 1][1])
-                label_match = raw_rows[j - 1][0] == expected_names[i - 1]
-                if similarity >= 0.35 or (label_match and similarity >= 0.20):
-                    candidate = scores[i - 1][j - 1] + similarity + (0.20 if label_match else 0.0)
-                    if candidate > best:
-                        best, action = candidate, "match"
-            scores[i][j], actions[i][j] = best, action
+    """Preserve target labels first; use verse evidence only for missing labels."""
+    assignments = [None] * len(items)
+    used_rows = set()
 
-    assignments = [None] * count
-    unmatched = []
-    i, j = count, raw_count
-    while i or j:
-        action = actions[i][j]
-        if action == "match":
-            assignments[i - 1] = (j - 1, verse_similarity(items[i - 1].text, raw_rows[j - 1][1]))
-            i -= 1
-            j -= 1
-        elif action == "root_gap":
-            i -= 1
-        elif action == "raw_gap":
-            if raw_rows[j - 1][0] is not None:
-                unmatched.append({"row": j, "label": raw_rows[j - 1][0], "text": raw_rows[j - 1][1]})
-            j -= 1
-        else:
-            raise ValueError("Forest alignment failed")
-    unmatched.reverse()
+    # A labeled annotation is primary evidence, even when its verse differs
+    # from the compiled base text. Such variants must be flagged, not "fixed".
+    for i, item in enumerate(items):
+        candidates = []
+        for j, (label, annotation) in enumerate(raw_rows):
+            if j not in used_rows and label == expected_names[i]:
+                candidates.append((verse_similarity(item.text, annotation), j))
+        if candidates:
+            similarity, j = max(candidates)
+            assignments[i] = (j, similarity)
+            used_rows.add(j)
+
+    # A missing or demonstrably wrong label may be recovered only by a strong
+    # verse match among rows not already claimed by their own labeled target.
+    for i, item in enumerate(items):
+        if assignments[i] is not None:
+            continue
+        candidates = []
+        for j, (_, annotation) in enumerate(raw_rows):
+            if j not in used_rows:
+                similarity = verse_similarity(item.text, annotation)
+                if similarity >= 0.55:
+                    candidates.append((similarity, j))
+        if candidates:
+            similarity, j = max(candidates)
+            assignments[i] = (j, similarity)
+            used_rows.add(j)
+
+    unmatched = [
+        {"row": j + 1, "label": raw_rows[j][0], "text": raw_rows[j][1]}
+        for j in range(len(raw_rows))
+        if j not in used_rows and raw_rows[j][0] is not None
+    ]
     return assignments, unmatched
 
 
