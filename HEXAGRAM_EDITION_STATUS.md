@@ -34,6 +34,19 @@
 
 **Resume point:** after the current batch, validate and commit #13–24, then continue with #25–28 in King Wen order. Do not treat the older `output/hexagram_*` files as complete composite editions: only #1–2 previously had Forest English drafts; #3–64 previously contained DeKorne material only.
 
+## Known annotated-source gaps
+
+The annotated commentary has no separate row for these transformations. Keep the verse and mark the gap; do not substitute another target's annotation.
+
+| Source hexagram | Target hexagram(s) |
+|---|---|
+| #22 (Mountain/Fire) | #20 (Wind/earth) |
+| #27 (Mountain/Thunder) | #47 (Lake/Water), #48 (Water/Wind) |
+| #40 (Thunder/Water) | #48 (Water/Wind) |
+| #46 (earth/Wind) | #49 (Lake/Fire) |
+
+Some annotated rows also carry substantially different verses from the compiled base (for example #2→10, #10→25 and →27, and #12→57 and →58). Preserve both and add the source-variant note; never silently realign them.
+
 ## Session metrics and bottlenecks
 
-To be completed at the end of the 2026-12-22 run with wall-clock time, file/section counts, verification results, and practical lessons for the remaining 52 files.
+To be completed at the end of the 2026-12-22 run with wall-clock time, file/section counts, verification results, and practical lessons for the remaining files.
