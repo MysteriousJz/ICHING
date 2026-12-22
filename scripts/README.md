@@ -92,5 +92,8 @@ Supporting files:
 - `build_hexagram_translation_data.py` — source/pinyin packet builder
 - `assemble_hexagram_editions.py` — DeKorne + Chinese commentary composite builder
 - `validate_hexagram_editions.py` — source coverage and format checks
+- `build_hexagram_index.py` — structural navigation index in `周易/en/README.md`
 
 See `HEXAGRAM_EDITION_STATUS.md` for the canonical format and resume point.
+
+Forest annotations are aligned label-first because some volumes swap rows or print variant verses. A strong verse match is used only when the target label is absent or wrong. Substantial base/annotated verse differences are marked as source variants; missing annotated rows are marked as source gaps, never silently filled.

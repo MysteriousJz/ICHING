@@ -161,6 +161,8 @@ def assemble(packet: dict, translation: dict, output_html: str) -> str:
         ])
         if not source.get("annotation_present", True):
             lines.append("**Source note:** the annotated volume has no separate row for this transformation; only the verse is present. No annotation has been invented.")
+        elif source.get("annotation_match_score", 1.0) < 0.35:
+            lines.append("**Source variant:** the compiled base verse and the annotated row's verse differ substantially. Both are preserved: EN (verse) follows the base; EN (annotation) follows the annotated row.")
         if item.get("figures_and_terms"):
             lines.append(f"**Figures and terms:** {item['figures_and_terms']}")
         if item.get("uncertain"):

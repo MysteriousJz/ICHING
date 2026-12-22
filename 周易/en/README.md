@@ -1,0 +1,74 @@
+# Composite Hexagram Editions — Structural Index
+
+**Complete and validated: 12/64.** Pending entries are shown so the whole King Wen sequence remains navigable.
+
+Upper/lower trigram labels: Sky, earth, Thunder, Wind, Water, Fire, Mountain, Lake. No hexagram names are used.
+
+| King Wen | Upper / lower | Edition |
+|---:|---|---|
+| 1 | Sky / Sky | #1 (Sky/Sky) — [Open edition](hexagram_01.en.md) |
+| 2 | earth / earth | #2 (earth/earth) — [Open edition](hexagram_02.en.md) |
+| 3 | Water / Thunder | #3 (Water/Thunder) — [Open edition](hexagram_03.en.md) |
+| 4 | Mountain / Water | #4 (Mountain/Water) — [Open edition](hexagram_04.en.md) |
+| 5 | Water / Sky | #5 (Water/Sky) — [Open edition](hexagram_05.en.md) |
+| 6 | Sky / Water | #6 (Sky/Water) — [Open edition](hexagram_06.en.md) |
+| 7 | earth / Water | #7 (earth/Water) — [Open edition](hexagram_07.en.md) |
+| 8 | Water / earth | #8 (Water/earth) — [Open edition](hexagram_08.en.md) |
+| 9 | Wind / Sky | #9 (Wind/Sky) — [Open edition](hexagram_09.en.md) |
+| 10 | Sky / Lake | #10 (Sky/Lake) — [Open edition](hexagram_10.en.md) |
+| 11 | earth / Sky | #11 (earth/Sky) — [Open edition](hexagram_11.en.md) |
+| 12 | Sky / earth | #12 (Sky/earth) — [Open edition](hexagram_12.en.md) |
+| 13 | Sky / Fire | #13 (Sky/Fire) — Pending |
+| 14 | Fire / Sky | #14 (Fire/Sky) — Pending |
+| 15 | earth / Mountain | #15 (earth/Mountain) — Pending |
+| 16 | Thunder / earth | #16 (Thunder/earth) — Pending |
+| 17 | Lake / Thunder | #17 (Lake/Thunder) — Pending |
+| 18 | Mountain / Wind | #18 (Mountain/Wind) — Pending |
+| 19 | earth / Lake | #19 (earth/Lake) — Pending |
+| 20 | Wind / earth | #20 (Wind/earth) — Pending |
+| 21 | Fire / Thunder | #21 (Fire/Thunder) — Pending |
+| 22 | Mountain / Fire | #22 (Mountain/Fire) — Pending |
+| 23 | Mountain / earth | #23 (Mountain/earth) — Pending |
+| 24 | earth / Thunder | #24 (earth/Thunder) — Pending |
+| 25 | Sky / Thunder | #25 (Sky/Thunder) — Pending |
+| 26 | Mountain / Sky | #26 (Mountain/Sky) — Pending |
+| 27 | Mountain / Thunder | #27 (Mountain/Thunder) — Pending |
+| 28 | Lake / Wind | #28 (Lake/Wind) — Pending |
+| 29 | Water / Water | #29 (Water/Water) — Pending |
+| 30 | Fire / Fire | #30 (Fire/Fire) — Pending |
+| 31 | Lake / Mountain | #31 (Lake/Mountain) — Pending |
+| 32 | Thunder / Wind | #32 (Thunder/Wind) — Pending |
+| 33 | Sky / Mountain | #33 (Sky/Mountain) — Pending |
+| 34 | Thunder / Sky | #34 (Thunder/Sky) — Pending |
+| 35 | Fire / earth | #35 (Fire/earth) — Pending |
+| 36 | earth / Fire | #36 (earth/Fire) — Pending |
+| 37 | Wind / Fire | #37 (Wind/Fire) — Pending |
+| 38 | Fire / Lake | #38 (Fire/Lake) — Pending |
+| 39 | Water / Mountain | #39 (Water/Mountain) — Pending |
+| 40 | Thunder / Water | #40 (Thunder/Water) — Pending |
+| 41 | Mountain / Lake | #41 (Mountain/Lake) — Pending |
+| 42 | Wind / Thunder | #42 (Wind/Thunder) — Pending |
+| 43 | Lake / Sky | #43 (Lake/Sky) — Pending |
+| 44 | Sky / Wind | #44 (Sky/Wind) — Pending |
+| 45 | Lake / earth | #45 (Lake/earth) — Pending |
+| 46 | earth / Wind | #46 (earth/Wind) — Pending |
+| 47 | Lake / Water | #47 (Lake/Water) — Pending |
+| 48 | Water / Wind | #48 (Water/Wind) — Pending |
+| 49 | Lake / Fire | #49 (Lake/Fire) — Pending |
+| 50 | Fire / Wind | #50 (Fire/Wind) — Pending |
+| 51 | Thunder / Thunder | #51 (Thunder/Thunder) — Pending |
+| 52 | Mountain / Mountain | #52 (Mountain/Mountain) — Pending |
+| 53 | Wind / Mountain | #53 (Wind/Mountain) — Pending |
+| 54 | Thunder / Lake | #54 (Thunder/Lake) — Pending |
+| 55 | Thunder / Fire | #55 (Thunder/Fire) — Pending |
+| 56 | Fire / Mountain | #56 (Fire/Mountain) — Pending |
+| 57 | Wind / Wind | #57 (Wind/Wind) — Pending |
+| 58 | Lake / Lake | #58 (Lake/Lake) — Pending |
+| 59 | Wind / Water | #59 (Wind/Water) — Pending |
+| 60 | Water / Lake | #60 (Water/Lake) — Pending |
+| 61 | Wind / Lake | #61 (Wind/Lake) — Pending |
+| 62 | Thunder / Mountain | #62 (Thunder/Mountain) — Pending |
+| 63 | Water / Fire | #63 (Water/Fire) — Pending |
+| 64 | Fire / Water | #64 (Fire/Water) — Pending |
+
+Every completed edition preserves DeKorne's Notes & Paraphrases and contains all 64 Forest transformations with source-aligned annotations and reading keys.
