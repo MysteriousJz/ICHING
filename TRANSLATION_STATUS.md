@@ -11,7 +11,7 @@
 
 **Session log:** every completed session appends a row to the Session Log at the bottom AND a summary entry in `TRANSLATION_LOG.md`.
 
-**Active queue jump (2026-12-22):** Joey commissioned composite per-hexagram English editions with structural titles and special Forest of Fates treatment. These are tracked separately in `HEXAGRAM_EDITION_STATUS.md` and written to `周易/en/`; #1–32 are complete; next is #33–36. This composite task is distinct from the pending S36 base-text translation and does not mark S36 complete.
+**Active queue jump (2026-12-22):** Joey commissioned composite per-hexagram English editions with structural titles and special Forest of Fates treatment. These are tracked separately in `HEXAGRAM_EDITION_STATUS.md` and written to `周易/en/`; #1–32 are complete; all remaining #33–64 are in progress in parallel. This composite task is distinct from the pending S36 base-text translation and does not mark S36 complete.
 
 ---
 

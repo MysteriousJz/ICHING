@@ -29,9 +29,9 @@
 | King Wen numbers | Status |
 |---|---|
 | 1–32 | ✅ Complete and validated (2,048/2,048 Forest transformations) |
-| 33–64 | ⬜ Pending |
+| 33–64 | 🟡 All 32 in progress in parallel (2026-12-22 continuation) |
 
-**Resume point:** continue with **#33–36** in King Wen order: #33 (Sky/Mountain), #34 (Thunder/Sky), #35 (Fire/earth), #36 (earth/Fire). Then #37–40 (watch the #40→#48 annotation gap), #41–44, #45–48 (watch #46→#49), and so on through #64. Do not treat the older `output/hexagram_*` files as complete composite editions: only #1–2 previously had Forest English drafts; #3–64 previously contained DeKorne material only.
+**Resume point:** all remaining pairs #33–64 are assigned. Assemble, validate, and commit each pair as it finishes. Special source gaps: #40→#48 and #46→#49. No partial file is committed. Do not treat the older `output/hexagram_*` files as complete composite editions: only #1–2 previously had Forest English drafts; #3–64 previously contained DeKorne material only.
 
 ## Known annotated-source gaps
 
