@@ -267,3 +267,15 @@ All 11 Miscellaneous Chapters translated into `雜篇/en/` (2026-11-22, requeste
 - Quality: **504 uncertainty flags**, **17 substantial source variants**, **3 source annotation gaps** explicitly marked. No content was invented to fill gaps. Full 32-file source identity, target headings, entry counts, notes, and terminology checks passed.
 - Bottlenecks: Forest annotation volume and source defects (swapped/mislabeled rows, variant verses, missing rows, damaged glyphs). Label-first alignment was required; naive positional matching was unsafe. Artifact-directory differences among workers added minor collection overhead.
 - Next: **#33–36**, then #37–40 (gap #40→#48), #41–44, #45–48 (gap #46→#49), continuing through #64. Remaining estimate at the same parallel cadence: ~60–80 minutes including validation.
+
+---
+
+## Session entry 14 — S-hex-2: Composite Hexagram Collection COMPLETE (2026-12-22)
+
+- Joey asked to repeat the parallel run rather than process only the next small batch. **All 32 remaining files (#33–64) were assigned across 16 pair-workers** and completed.
+- **Final result: 64/64 complete composite editions** in `周易/en/`, with structural navigation at `周易/en/README.md`.
+- Final coverage: **4,096/4,096 Forest verses and preserved annotations**, **1,274 Wang Bi entries**, 22 Wenyan entries, a full Jing Fang entry for each hexagram, canonical ZH/PY, and DeKorne comparative translations + Notes & Paraphrases.
+- Collection totals: **434,729 Han including annotated rows** (not unique Han); **~859,737 English words** in the new commentary fields excluding DeKorne; **3,710** figure/cultural explanations.
+- Quality: **1,027 uncertainty notes**, **29 substantial source variants**, **5 documented source annotation gaps**. No annotation was invented to fill gaps.
+- Final-wave wall clock: **03:01–03:21 UTC (~20 min)**; combined first and second runs: **~89 minutes**. This was 16-way pair parallelism and is not a solo Han/hour benchmark.
+- Full-64 validation passed: source identity, exact target headings, all entry counts, DeKorne notes, required terminology. No first-pass hexagram translation remains.

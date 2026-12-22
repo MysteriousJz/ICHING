@@ -28,10 +28,9 @@
 
 | King Wen numbers | Status |
 |---|---|
-| 1–32 | ✅ Complete and validated (2,048/2,048 Forest transformations) |
-| 33–64 | 🟡 All 32 in progress in parallel (2026-12-22 continuation) |
+| 1–64 | ✅ **COMPLETE — 64/64 editions validated; 4,096/4,096 Forest transformations** |
 
-**Resume point:** all remaining pairs #33–64 are assigned. Assemble, validate, and commit each pair as it finishes. Special source gaps: #40→#48 and #46→#49. No partial file is committed. Do not treat the older `output/hexagram_*` files as complete composite editions: only #1–2 previously had Forest English drafts; #3–64 previously contained DeKorne material only.
+**Collection complete (2026-12-22, 03:21 UTC).** No further hexagrams remain. Start from `周易/en/README.md` for structural navigation. The source gaps at #40→#48 and #46→#49 were documented and are included in the five-gap total. Do not treat the older `output/hexagram_*` files as complete composite editions: only #1–2 previously had Forest English drafts; #3–64 previously contained DeKorne material only.
 
 ## Known annotated-source gaps
 
@@ -41,8 +40,8 @@ The annotated commentary has no separate row for these transformations. Keep the
 |---|---|---|
 | #22 (Mountain/Fire) | #20 (Wind/earth) | ✅ Documented in completed edition |
 | #27 (Mountain/Thunder) | #47 (Lake/Water), #48 (Water/Wind) | ✅ Documented in completed edition |
-| #40 (Thunder/Water) | #48 (Water/Wind) | ⬜ Pending |
-| #46 (earth/Wind) | #49 (Lake/Fire) | ⬜ Pending |
+| #40 (Thunder/Water) | #48 (Water/Wind) | ✅ Documented in completed edition |
+| #46 (earth/Wind) | #49 (Lake/Fire) | ✅ Documented in completed edition |
 
 Some annotated rows also carry substantially different verses from the compiled base (for example #2→10, #10→25 and →27, and #12→57 and →58). Preserve both and add the source-variant note; never silently realign them.
 
@@ -59,6 +58,20 @@ Some annotated rows also carry substantially different verses from the compiled 
 - **Review boundary:** source coverage and structure are mechanically verified; English received spot review plus automated completeness/terminology checks, not an independent line-by-line scholarly review. The 504 flags identify the passages needing the closest human attention.
 - **Rate interpretation:** this was parallel chapter-level orchestration (up to six translation workers), so file/Han rates are **not comparable to a solo translator's Han/hour**. The first commit occurred at 01:34; later batches arrived roughly every 15–25 minutes with validation and commits interleaved.
 
-### Moving forward
+### Final continuation wave — 03:01–03:21 UTC (~20 minutes)
 
-Continue in three waves: **#33–44, #45–56, #57–64**, retaining pair-level parallelism if available. At the measured wave cadence, the remaining 32 files should take roughly **60–80 minutes including validation**, with extra care for #40→#48 and #46→#49. Re-run the assembler, validator, and index builder after every pair or small batch; update this file and `TRANSLATION_STATUS.md` in the same commit.
+The remaining **32 editions (#33–64)** were assigned across **16 pair-level workers** simultaneously. All returned within about 19 minutes; assembly and whole-collection validation completed at 03:21 UTC. This confirmed that the earlier estimate referred to the next *pair batch*, not the remaining workload.
+
+### Final collection totals (64/64)
+
+- **64 complete composite editions**, 4,096/4,096 Forest transformations.
+- **434,729 Han including annotated rows**; approximately **859,737 English words** in the new commentary fields, excluding the preserved DeKorne base.
+- **1,274 Wang Bi entries**, 22 Wenyan entries, and a complete Jing Fang entry for every hexagram.
+- **3,710 transformations** with explicit figure/cultural explanations; every transformation has a reading key.
+- **1,027 entry-level uncertainty notes**, **29 source variants**, and **5 documented annotation gaps**. No missing annotation was invented.
+- Whole-64 validation passed after the final four files: exact source Chinese, structural target headings, entry counts, DeKorne notes, and terminology.
+- Combined 2026-12-22 project time: approximately **89 minutes** across the initial 32-file run and this final 32-file continuation wave.
+
+### Maintenance
+
+For any future correction, edit the relevant translation JSON or output file, rerun `assemble_hexagram_editions.py`, `validate_hexagram_editions.py`, and `build_hexagram_index.py`, then update this tracker and `TRANSLATION_STATUS.md` in the same commit. No further first-pass hexagram translation remains.

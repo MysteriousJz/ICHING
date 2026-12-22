@@ -1,6 +1,6 @@
 # Composite Hexagram Editions — Structural Index
 
-**Complete and validated: 64/64.** Pending entries are shown so the whole King Wen sequence remains navigable.
+**COMPLETE: 64/64 editions validated.**
 
 Upper/lower trigram labels: Sky, earth, Thunder, Wind, Water, Fire, Mountain, Lake. No hexagram names are used.
 

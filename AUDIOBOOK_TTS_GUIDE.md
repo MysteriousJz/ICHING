@@ -15,7 +15,7 @@ The repo is a library of books from the Chinese Text Project (ctext.org) capture
 ├── 道可道/莊子/雜篇/en/   ← Zhuangzi Miscellaneous (11 files)  ✅ COMPLETE
 ├── 焦氏易林注/en/         ← Jiao's Yilin commentary (4/16 juans) 🟡 partial
 ├── 黃帝內經/素問/en/      ← Huangdi Neijing Suwen (81/81)     ✅ COMPLETE
-├── 周易/en/               ← Composite hexagram editions (32/64) 🟡 separate schema
+├── 周易/en/               ← Composite hexagram editions (64/64) ✅ COMPLETE schema
 ├── TRANSLATION_STATUS.md  ← CANONICAL progress tracker (read first)
 ├── TRANSLATION_LOG.md     ← per-session metrics
 ├── CORPUS_PARAMETRIZATION.md ← full-corpus survey (per-book Han counts)
@@ -107,13 +107,13 @@ def parse_en_md(path):
 | 莊子 Zhuangzi — Outer Chapters | `道可道/莊子/外篇/en/` | 15 | 203 | 28,046 |
 | 莊子 Zhuangzi — Miscellaneous | `道可道/莊子/雜篇/en/` | 11 | 197 | 23,341 |
 | 黃帝內經/素問 Suwen | `黃帝內經/素問/en/` | **81 — COMPLETE** | **630** | **88,217** |
+| 周易 composite editions | `周易/en/` | **64 — COMPLETE** | **4,096 Forest + canonical/DeKorne sections** | **434,729 incl. annotations** |
 
 ### 🟡 Partially translated
 
 | Book | Path | Done | Remaining | Notes |
 |---|---|---|---|---|
 | 焦氏易林注 | `焦氏易林注/en/` | 4/16 juans （卷一–卷四） | juans 5–16 | Each juan = 序 + 64 verse sections |
-| 周易 composite editions | `周易/en/` | **32/64 hexagrams** | 32 files | Separate richer schema; see `HEXAGRAM_EDITION_STATUS.md` and `周易/en/README.md` |
 
 ### ❌ Not yet translated (do not attempt TTS — source only)
 
@@ -126,4 +126,4 @@ def parse_en_md(path):
 - The relaxed parser above was validated against **all** current `en/` folders (118 files, 1,353 sections) on 2026-12-20 — every file parses with zero failures.
 - Character encoding is UTF-8 everywhere. Pinyin uses Unicode combining tone marks precomposed (ā á ǎ à etc.).
 
-*Guide version 4 — updated 2026-12-22 by the translation agent (Sarah). Update the §4 snapshot from TRANSLATION_STATUS.md as books complete; composite hexagram schema is tracked separately.*
+*Guide version 5 — updated 2026-12-22 by the translation agent (Sarah). Update the §4 snapshot from TRANSLATION_STATUS.md as books complete; composite hexagram schema is tracked separately.*
