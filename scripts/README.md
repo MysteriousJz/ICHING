@@ -70,3 +70,30 @@ Outputs:
 - `output/daodejing_collection.html`
 - `output/yijing_commentaries_anthology.html`
 - `output/tcm_classics_collection.html`
+
+## Composite hexagram editions
+
+Build source/translation work packets (requires `pypinyin`):
+
+```bash
+python scripts/build_hexagram_translation_data.py --numbers 1-8
+```
+
+Assemble and validate completed translation JSON files:
+
+```bash
+python scripts/assemble_hexagram_editions.py --numbers 1,2,3
+python scripts/validate_hexagram_editions.py --numbers 1,2,3
+```
+
+Supporting files:
+
+- `hexagram_structure.py` — King Wen sequence and structural trigram labels
+- `build_hexagram_translation_data.py` — source/pinyin packet builder
+- `assemble_hexagram_editions.py` — DeKorne + Chinese commentary composite builder
+- `validate_hexagram_editions.py` — source coverage and format checks
+- `build_hexagram_index.py` — structural navigation index in `周易/en/README.md`
+
+See `HEXAGRAM_EDITION_STATUS.md` for the canonical format and resume point.
+
+Forest annotations are aligned label-first because some volumes swap rows or print variant verses. A strong verse match is used only when the target label is absent or wrong. Substantial base/annotated verse differences are marked as source variants; missing annotated rows are marked as source gaps, never silently filled.
