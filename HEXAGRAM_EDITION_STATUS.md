@@ -29,10 +29,13 @@
 | King Wen numbers | Status |
 |---|---|
 | 1–12 | ✅ Complete and validated (768/768 Forest transformations) |
-| 13–24 | 🟡 In progress (2026-12-22 session) |
-| 25–64 | ⬜ Pending |
+| 13–14 | ✅ Complete and validated |
+| 15–18 | 🟡 In progress (2026-12-22 session) |
+| 19–24 | ✅ Complete and validated |
+| 25–32 | 🟡 In progress (2026-12-22 session) |
+| 33–64 | ⬜ Pending |
 
-**Resume point:** after the current batch, validate and commit #13–24, then continue with #25–28 in King Wen order. Do not treat the older `output/hexagram_*` files as complete composite editions: only #1–2 previously had Forest English drafts; #3–64 previously contained DeKorne material only.
+**Resume point:** complete and commit #15–18 and #25–32, then continue with #33–36 in King Wen order. Do not treat the older `output/hexagram_*` files as complete composite editions: only #1–2 previously had Forest English drafts; #3–64 previously contained DeKorne material only.
 
 ## Known annotated-source gaps
 
