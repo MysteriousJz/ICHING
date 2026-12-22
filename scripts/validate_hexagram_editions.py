@@ -43,6 +43,9 @@ def main() -> int:
 
         for source, item in zip(packet["forest"], translation["forest"]):
             index = source["index"]
+            expected_heading = f"### #{number} → #{source['target']} "
+            if expected_heading not in text:
+                failures.append(f"#{number} Forest {index}: wrong/missing target heading {expected_heading.strip()}")
             if source["zh_verse"] not in text or source["zh_annotation"] not in text:
                 failures.append(f"#{number} Forest {index}: source Chinese missing/changed")
             for key in ("verse_en", "annotation_en", "reading_key"):
