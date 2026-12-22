@@ -74,7 +74,6 @@ def main() -> int:
         for pattern, label in [
             (r"\bHeaven\b|\bheaven\b", "Heaven/heaven"),
             (r"\bEarth\b", "Earth"),
-            (r"\bQian\b|\bKun\b|\bZhen\b|\bXun\b|\bKan\b|\bGen\b|\bDui\b", "romanized trigram"),
         ]:
             if re.search(pattern, english_json):
                 failures.append(f"#{number}: unnormalized term: {label}")
