@@ -1,6 +1,6 @@
 # Composite Hexagram Editions — Structural Index
 
-**Complete and validated: 32/64.** Pending entries are shown so the whole King Wen sequence remains navigable.
+**Complete and validated: 38/64.** Pending entries are shown so the whole King Wen sequence remains navigable.
 
 Upper/lower trigram labels: Sky, earth, Thunder, Wind, Water, Fire, Mountain, Lake. No hexagram names are used.
 
@@ -44,8 +44,8 @@ Upper/lower trigram labels: Sky, earth, Thunder, Wind, Water, Fire, Mountain, La
 | 36 | earth / Fire | #36 (earth/Fire) — Pending |
 | 37 | Wind / Fire | #37 (Wind/Fire) — Pending |
 | 38 | Fire / Lake | #38 (Fire/Lake) — Pending |
-| 39 | Water / Mountain | #39 (Water/Mountain) — Pending |
-| 40 | Thunder / Water | #40 (Thunder/Water) — Pending |
+| 39 | Water / Mountain | #39 (Water/Mountain) — [Open edition](hexagram_39.en.md) |
+| 40 | Thunder / Water | #40 (Thunder/Water) — [Open edition](hexagram_40.en.md) |
 | 41 | Mountain / Lake | #41 (Mountain/Lake) — Pending |
 | 42 | Wind / Thunder | #42 (Wind/Thunder) — Pending |
 | 43 | Lake / Sky | #43 (Lake/Sky) — Pending |
@@ -62,10 +62,10 @@ Upper/lower trigram labels: Sky, earth, Thunder, Wind, Water, Fire, Mountain, La
 | 54 | Thunder / Lake | #54 (Thunder/Lake) — Pending |
 | 55 | Thunder / Fire | #55 (Thunder/Fire) — Pending |
 | 56 | Fire / Mountain | #56 (Fire/Mountain) — Pending |
-| 57 | Wind / Wind | #57 (Wind/Wind) — Pending |
-| 58 | Lake / Lake | #58 (Lake/Lake) — Pending |
-| 59 | Wind / Water | #59 (Wind/Water) — Pending |
-| 60 | Water / Lake | #60 (Water/Lake) — Pending |
+| 57 | Wind / Wind | #57 (Wind/Wind) — [Open edition](hexagram_57.en.md) |
+| 58 | Lake / Lake | #58 (Lake/Lake) — [Open edition](hexagram_58.en.md) |
+| 59 | Wind / Water | #59 (Wind/Water) — [Open edition](hexagram_59.en.md) |
+| 60 | Water / Lake | #60 (Water/Lake) — [Open edition](hexagram_60.en.md) |
 | 61 | Wind / Lake | #61 (Wind/Lake) — Pending |
 | 62 | Thunder / Mountain | #62 (Thunder/Mountain) — Pending |
 | 63 | Water / Fire | #63 (Water/Fire) — Pending |
